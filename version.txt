@@ -1,4 +1,4 @@
 {
     "version": "2.1"
-    "FW_SHA256": "ec5fa897265b00198f4dc8225132d4c90ee91e4f9c8e30bbbb1ebc91f78ad0ad"
+    "FW_SHA256": "a7d303dd4dbb3286a2286084b90a7d9f33708b6aed883c62321342814cc97ab9"
 }
